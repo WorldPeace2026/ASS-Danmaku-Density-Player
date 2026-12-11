@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+mpv/
+*.ass
+*.mp4
+*.mkv
